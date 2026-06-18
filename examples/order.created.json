@@ -1,0 +1,32 @@
+{
+  "id": "evt_example_order_created",
+  "type": "order.created",
+  "created_at": "2026-06-18T15:30:00Z",
+  "headers": {
+    "X-Example-Source": "fixture",
+    "X-Webhook-Schema": "2026-06"
+  },
+  "payload": {
+    "order": {
+      "id": "ord_demo_1001",
+      "customer_id": "cus_demo_2001",
+      "status": "created",
+      "total_cents": 4299,
+      "currency": "USD",
+      "line_items": [
+        {
+          "sku": "demo-plan-monthly",
+          "quantity": 1,
+          "amount_cents": 4299
+        }
+      ]
+    },
+    "delivery": {
+      "attempt": 1,
+      "mode": "test"
+    }
+  },
+  "metadata": {
+    "description": "Safe example event for testing order-created webhook handling"
+  }
+}
